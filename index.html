@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>吳采盈 Amber Ng 攝影助理</title>
+<meta name="description" content="Amber Ng 吳采盈，攝影助理與影像製作。三間攝影工作室助理經驗，參與海尼根、LINE、YAMAHA、達美樂等品牌拍攝專案。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+/* Japanese Modern Editorial：瓷白底、灰藍點綴、編輯式網格。
+   英文（Playfair Display / DM Sans）當主視覺，中文（Noto Sans TC）當輔助資訊。單一淺色主題。 */
+:root{
+  color-scheme:light;
+  --ivory:#F5F3EE;
+  --charcoal:#292D30;
+  --dusty:#8299A5;
+  --mist:#DCE3E3;
+  --sand:#D8D3C9;
+  --slate:#435866;
+  --muted:#6C7479;
+  --serif:"Playfair Display","Noto Serif TC",Georgia,serif;
+  --sans:"DM Sans","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  --gutter:clamp(18px,4.5vw,60px);
+  --max:1240px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ivory);color:var(--charcoal);font-family:var(--sans);font-size:16px;line-height:1.8}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--slate);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
+.label{font-size:12px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--slate)}
+.zh{color:var(--muted);font-size:14px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(245,243,238,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--sand)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
+.brand{font-weight:700;font-size:15px;letter-spacing:.22em;text-decoration:none}
+.nav nav{display:flex;gap:clamp(14px,3vw,34px)}
+.nav nav a{font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;color:var(--muted)}
+.nav nav a:hover{color:var(--charcoal)}
+
+/* hero */
+.hero{padding:clamp(40px,7vw,96px) 0 clamp(44px,7vw,96px)}
+.hero .wrap{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(14px,2vw,28px);align-items:end}
+.hero-text{grid-column:1 / span 6;padding-bottom:clamp(0px,3vw,40px)}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(42px,6.6vw,92px);line-height:1.06;letter-spacing:-.01em;margin:22px 0 0;text-wrap:balance}
+.hero h1 em{font-style:italic;color:var(--slate)}
+.hero .sub{margin:26px 0 0;font-size:clamp(16px,1.5vw,19px)}
+.hero .name{margin:6px 0 0;color:var(--muted);font-size:15px}
+.cta{display:inline-flex;align-items:center;gap:10px;margin-top:34px;padding:15px 26px;background:var(--slate);color:var(--ivory);text-decoration:none;font-size:12.5px;font-weight:500;letter-spacing:.18em;text-transform:uppercase}
+.cta:hover{background:var(--charcoal)}
+.hero-a{grid-column:7 / span 4;margin:0}
+.hero-b{grid-column:11 / span 2;margin:0 0 clamp(30px,6vw,90px)}
+.hero-a img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.hero-b img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.hero figcaption{margin-top:10px;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.facts{grid-column:1 / -1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(34px,5vw,64px);border-top:1px solid var(--sand)}
+.facts div{padding:20px 12px 0 0}
+.facts b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(28px,3.8vw,46px);line-height:1.2;font-variant-numeric:tabular-nums}
+.facts span{color:var(--muted);font-size:14px}
+
+/* sections */
+section{padding:clamp(52px,8vw,112px) 0;border-top:1px solid var(--sand)}
+section.tint{background:var(--mist);border-top:0}
+.head{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:10px clamp(14px,2vw,28px);align-items:end;margin-bottom:clamp(28px,4.5vw,56px)}
+.head .label{grid-column:1 / -1}
+h2{grid-column:1 / span 7;font-family:var(--serif);font-weight:400;font-size:clamp(34px,5.2vw,68px);line-height:1.08;margin:0;letter-spacing:-.01em;text-wrap:balance}
+.head .side{grid-column:8 / -1;justify-self:end;text-align:right;color:var(--muted);font-size:14px;margin:0}
+
+/* works */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:clamp(26px,4vw,44px)}
+.chip{font:inherit;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);background:none;border:1px solid var(--sand);padding:9px 16px;cursor:pointer}
+.chip:hover{color:var(--charcoal);border-color:var(--dusty)}
+.chip[aria-pressed="true"]{background:var(--charcoal);border-color:var(--charcoal);color:var(--ivory)}
+.group{margin-top:clamp(44px,7vw,88px)}
+.group:first-child{margin-top:0}
+.group[hidden]{display:none}
+.gh{display:flex;align-items:baseline;gap:8px 18px;flex-wrap:wrap;margin-bottom:22px;padding-bottom:14px;border-bottom:1px solid var(--sand)}
+.gh .num{font-size:12px;letter-spacing:.16em;color:var(--dusty);font-weight:700}
+.gh h3{margin:0;font-family:var(--serif);font-weight:400;font-size:clamp(24px,2.8vw,34px);line-height:1.2}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(22px,3vw,40px) clamp(14px,2vw,28px);align-items:start}
+.card{grid-column:span 4;text-decoration:none;display:flex;flex-direction:column;gap:12px}
+.card.s3{grid-column:span 3}.card.s6{grid-column:span 6}
+.card[data-zoom]{cursor:zoom-in}
+/* 編輯式錯落：商品一大一小交錯，直式作品隔張下移 */
+[data-cat="product"] .card:nth-child(4n+1),[data-cat="product"] .card:nth-child(4n){grid-column:span 7}
+[data-cat="product"] .card:nth-child(4n+2),[data-cat="product"] .card:nth-child(4n+3){grid-column:span 5}
+[data-cat="portrait"] .card:nth-child(even){margin-top:clamp(18px,4vw,56px)}
+.media{position:relative;display:block;overflow:hidden;background:var(--mist)}
+.media.r169{aspect-ratio:16/9}
+.media.r45{aspect-ratio:4/5}
+.media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.card:hover .media img{transform:scale(1.03)}
+.ph{position:absolute;inset:0;display:flex;align-items:flex-end;padding:16px;background:linear-gradient(160deg,var(--mist),var(--sand))}
+.ph-t{font-family:var(--serif);font-size:clamp(17px,1.7vw,22px);line-height:1.35;color:var(--slate);max-width:82%}
+.play{position:absolute;right:12px;top:12px;width:36px;height:36px;border-radius:50%;background:rgba(245,243,238,.9)}
+.play::after{content:"";position:absolute;left:14px;top:11px;border-left:11px solid var(--charcoal);border-top:7px solid transparent;border-bottom:7px solid transparent}
+.cap{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 12px}
+.cap .t{font-weight:500;font-size:15.5px;line-height:1.5;flex:1 1 100%}
+.cap .role{color:var(--slate);font-size:13.5px;font-weight:500}
+.cap .m{color:var(--muted);font-size:13px}
+.links{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:34px;align-items:center}
+.link{font-size:14px;text-decoration:none;border-bottom:1px solid var(--dusty);padding-bottom:1px}
+.link:hover{color:var(--slate);border-color:var(--slate)}
+.credit{margin:22px 0 0;color:var(--muted);font-size:13.5px;max-width:54em}
+.expo{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(14px,2vw,28px);align-items:end}
+.expo img{width:100%;object-fit:cover}
+.expo .big{grid-column:span 8;aspect-ratio:16/9}
+.expo .small{grid-column:span 4;aspect-ratio:4/5}
+
+/* clients */
+.brands{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px clamp(18px,3vw,44px)}
+.brands li{font-family:var(--serif);font-size:clamp(22px,3vw,38px);line-height:1.35}
+.brands li:nth-child(even){font-style:italic;color:var(--slate)}
+.projects{list-style:none;margin:clamp(28px,4vw,48px) 0 0;padding:24px 0 0;border-top:1px solid rgba(41,45,48,.18);columns:3 240px;column-gap:40px;font-size:14.5px}
+.projects li{break-inside:avoid;padding:5px 0}
+
+/* about */
+.about{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(20px,3vw,40px) clamp(14px,2vw,28px);align-items:start}
+.about figure{grid-column:1 / span 4;margin:0}
+.about figure img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.about .bio{grid-column:6 / -1}
+.about .bio p{margin:0 0 1.1em;max-width:36em;font-size:clamp(15.5px,1.4vw,17px)}
+.about .bio .intro{font-family:var(--serif);font-style:italic;font-size:clamp(20px,2.2vw,27px);line-height:1.45;color:var(--slate);margin-bottom:1.2em}
+.edu{margin:30px 0 0;padding:0;list-style:none;border-top:1px solid var(--sand);max-width:36em}
+.edu li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--sand)}
+.edu b{font-weight:500}
+.edu span{color:var(--muted);font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* experience */
+.row{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px clamp(14px,2vw,28px);padding:26px 0;border-top:1px solid var(--sand)}
+.when{grid-column:1 / span 3;font-size:13.5px;letter-spacing:.06em;color:var(--muted);font-variant-numeric:tabular-nums;display:flex;gap:8px;padding-top:6px}
+.what{grid-column:4 / -1}
+.what h3{margin:0 0 8px;font-size:19px;font-weight:700;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline}
+.what .at{color:var(--slate);font-weight:500}
+.what ul{margin:0;padding:0;list-style:none;font-size:15px;max-width:44em;color:#474d51}
+.what li{padding-left:18px;position:relative}
+.what li::before{content:"";position:absolute;left:0;top:.9em;width:8px;height:1px;background:var(--dusty)}
+.skills{margin:clamp(40px,6vw,72px) 0 0;padding:0;list-style:none;border-top:1px solid var(--charcoal)}
+.skills li{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px clamp(14px,2vw,28px);align-items:baseline;padding:18px 0;border-bottom:1px solid var(--sand)}
+.skills .n{grid-column:span 1;font-size:12px;letter-spacing:.16em;color:var(--dusty);font-weight:700}
+.skills .en{grid-column:span 5;font-family:var(--serif);font-size:clamp(20px,2.3vw,28px);line-height:1.3}
+.skills .d{grid-column:span 6;font-size:14.5px;color:#474d51}
+
+/* contact */
+.contact{background:var(--charcoal);color:var(--ivory);border-top:0}
+.contact .label{color:var(--dusty)}
+.contact h2{grid-column:1 / span 9;font-size:clamp(38px,6.4vw,88px)}
+.contact .lead{margin:22px 0 0;color:#c4ccd0;max-width:34em}
+.contact .cta{background:var(--ivory);color:var(--charcoal)}
+.contact .cta:hover{background:var(--mist)}
+.cgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:clamp(36px,5vw,64px)}
+.cgrid div{border-top:1px solid rgba(245,243,238,.25);padding-top:14px;min-width:0}
+.cgrid a,.cgrid p{display:block;margin:6px 0 0;font-size:clamp(15px,1.5vw,18px);text-decoration:none;overflow-wrap:anywhere}
+.cgrid a:hover{color:var(--dusty)}
+footer{background:var(--charcoal);color:#9aa5ab;padding:22px 0 36px;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+footer .wrap{border-top:1px solid rgba(245,243,238,.18);padding-top:20px}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:50;background:rgba(41,45,48,.94);display:flex;align-items:center;justify-content:center;padding:var(--gutter)}
+.lb[hidden]{display:none}
+.lb .frame{max-width:min(1100px,100%);max-height:100%;display:flex}
+.lb .frame.video{width:min(1100px,100%);aspect-ratio:16/9;background:#000}
+.lb iframe{width:100%;height:100%;border:0}
+.lb img{max-width:100%;max-height:86vh;object-fit:contain}
+.lb button{position:absolute;top:16px;right:16px;font:inherit;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--ivory);background:none;border:1px solid rgba(245,243,238,.4);padding:9px 16px;cursor:pointer}
+
+@media (prefers-reduced-motion:no-preference){
+  .hero-text,.hero-a,.hero-b{animation:rise .9s ease both}
+  .hero-a{animation-delay:.08s}.hero-b{animation-delay:.16s}
+  @keyframes rise{from{opacity:.001;transform:translateY(10px)}to{opacity:1;transform:none}}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.media img{transition:none}}
+
+@media (max-width:960px){
+  .hero-text{grid-column:1 / -1}
+  .hero-a{grid-column:1 / span 7}
+  .hero-b{grid-column:8 / span 5}
+  .card.s4,.card.s3{grid-column:span 6}
+  .card.s3:has(.r45){grid-column:span 4}
+  .about figure{grid-column:1 / span 5}
+  .about .bio{grid-column:6 / -1}
+  .skills .en{grid-column:span 11}
+  .skills .d{grid-column:2 / -1}
+  .cgrid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  .nav nav a.opt{display:none}
+  h2,.contact h2{grid-column:1 / -1}
+  .head .side{grid-column:1 / -1;justify-self:start;text-align:left}
+  .grid .card,[data-cat="product"] .card:nth-child(n){grid-column:span 12}
+  .grid .card.s3:has(.r45){grid-column:span 6}
+  [data-cat="portrait"] .card:nth-child(even){margin-top:28px}
+  .expo .big,.expo .small{grid-column:1 / -1}
+  .about figure{grid-column:1 / span 8}
+  .about .bio{grid-column:1 / -1}
+  .when,.what{grid-column:1 / -1}
+  .facts b{font-size:25px}.facts span{font-size:12.5px}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">AMBER NG.</a>
+    <nav aria-label="主選單">
+      <a href="#works">Works</a>
+      <a class="opt" href="#about">About</a>
+      <a class="opt" href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-text">
+      <div class="label">Photography · Commercial · Film</div>
+      <h1>Visual Stories. <em>Thoughtfully</em> Captured.</h1>
+      <p class="sub">Photography Assistant &amp; Visual Creator based in Taiwan.</p>
+      <p class="name">吳采盈｜攝影助理・影像製作</p>
+      <a class="cta" href="#works">Explore Selected Works <span aria-hidden="true">↗</span></a>
+    </div>
+    <figure class="hero-a">
+      <img src="img/s-zang.webp" alt="藏風寫真，穿藏式服飾的人像與風中經幡">
+      <figcaption>Portrait — 2024</figcaption>
+    </figure>
+    <figure class="hero-b">
+      <img src="img/portrait.webp" alt="吳采盈手持相機的個人照">
+      <figcaption>Amber Ng</figcaption>
+    </figure>
+    <div class="facts">
+      <div><b>3</b><span>間攝影工作室助理經驗</span></div>
+      <div><b>21</b><span>件品牌與活動拍攝專案</span></div>
+      <div><b>2024–2026</b><span>持續在拍攝現場</span></div>
+    </div>
+  </div>
+</div>
+
+<section id="works">
+  <div class="wrap">
+    <div class="head">
+      <div class="label">01 — Selected Works ／ 作品</div>
+      <h2>Selected Works.</h2>
+      <p class="side">A collection of visual stories<br>2020–2026</p>
+    </div>
+    <div class="filters" role="group" aria-label="作品分類">
+      <button class="chip" type="button" data-f="all" aria-pressed="true">All 全部</button>
+      <button class="chip" type="button" data-f="photo" aria-pressed="false">Photography 攝影</button>
+      <button class="chip" type="button" data-f="video" aria-pressed="false">Film 影片</button>
+    </div>
+    <div id="grid">
+<div class="group" data-cat="product"><div class="gh"><span class="num">01</span><h3>Food & Product</h3><span class="zh">商業產品｜土曜日</span></div><div class="grid"><div class="card s6" data-zoom="img/p-neoflam.webp" tabindex="0" role="button" aria-label="放大檢視：NEOFLAM 極鮮封 Z 真空耐熱玻璃保鮮盒"><span class="media r169"><img src="img/p-neoflam.webp" alt="NEOFLAM 極鮮封 Z 真空耐熱玻璃保鮮盒" loading="lazy"></span><span class="cap"><span class="t">NEOFLAM 極鮮封 Z 真空耐熱玻璃保鮮盒</span><span class="role">攝影助理</span><span class="m">2024</span></span></div><div class="card s6" data-zoom="img/p-tefal.webp" tabindex="0" role="button" aria-label="放大檢視：四季 × Tefal 料理神隊友"><span class="media r169"><img src="img/p-tefal.webp" alt="四季 × Tefal 料理神隊友" loading="lazy"></span><span class="cap"><span class="t">四季 × Tefal 料理神隊友</span><span class="role">攝影助理</span><span class="m">2024</span></span></div><div class="card s6" data-zoom="img/p-yuan.webp" tabindex="0" role="button" aria-label="放大檢視：垣の全雞無煙電烤盤"><span class="media r169"><img src="img/p-yuan.webp" alt="垣の全雞無煙電烤盤" loading="lazy"></span><span class="cap"><span class="t">垣の全雞無煙電烤盤</span><span class="role">攝影助理</span><span class="m">2024</span></span></div><div class="card s6" data-zoom="img/p-onemeter.webp" tabindex="0" role="button" aria-label="放大檢視：one-meter 無塗層美型電子鍋"><span class="media r169"><img src="img/p-onemeter.webp" alt="one-meter 無塗層美型電子鍋" loading="lazy"></span><span class="cap"><span class="t">one-meter 無塗層美型電子鍋</span><span class="role">攝影助理</span><span class="m">2024</span></span></div></div></div>
+<div class="group" data-cat="portrait"><div class="gh"><span class="num">02</span><h3>Portrait</h3><span class="zh">人像寫真｜英雄攝影</span></div><div class="grid"><div class="card s3" data-zoom="img/s-zang.webp" tabindex="0" role="button" aria-label="放大檢視：藏風寫真"><span class="media r45"><img src="img/s-zang.webp" alt="藏風寫真" loading="lazy"></span><span class="cap"><span class="t">藏風寫真</span><span class="role">攝影助理</span><span class="m">英雄攝影 · 2024</span></span></div><div class="card s3" data-zoom="img/s-dune.webp" tabindex="0" role="button" aria-label="放大檢視：沙丘廢土風寫真"><span class="media r45"><img src="img/s-dune.webp" alt="沙丘廢土風寫真" loading="lazy"></span><span class="cap"><span class="t">沙丘廢土風寫真</span><span class="role">攝影助理</span><span class="m">英雄攝影 · 2024</span></span></div><div class="card s3" data-zoom="img/s-wolf.webp" tabindex="0" role="button" aria-label="放大檢視：狼族寫真"><span class="media r45"><img src="img/s-wolf.webp" alt="狼族寫真" loading="lazy"></span><span class="cap"><span class="t">狼族寫真</span><span class="role">攝影助理</span><span class="m">英雄攝影 · 2024</span></span></div><div class="card s3" data-zoom="img/s-princess.webp" tabindex="0" role="button" aria-label="放大檢視：古國公主寫真"><span class="media r45"><img src="img/s-princess.webp" alt="古國公主寫真" loading="lazy"></span><span class="cap"><span class="t">古國公主寫真</span><span class="role">攝影助理</span><span class="m">英雄攝影 · 2024</span></span></div></div></div>
+<div class="group" data-cat="film"><div class="gh"><span class="num">03</span><h3>Film</h3><span class="zh">長影片</span></div><div class="grid"><a class="card s4" data-yt="Mc15OzTTu4c" href="https://youtu.be/Mc15OzTTu4c" target="_blank" rel="noopener"><span class="media r169"><img src="img/f-zhuixun.webp" alt="《追尋》" loading="lazy"><span class="play" aria-hidden="true"></span></span><span class="cap"><span class="t">《追尋》</span><span class="role">攝影助理</span><span class="m">2023</span></span></a><a class="card s4" data-yt="1vEiA1sVHmA" href="https://youtu.be/1vEiA1sVHmA" target="_blank" rel="noopener"><span class="media r169"><img src="img/f-xunhuan.webp" alt="《循環的夜》" loading="lazy"><span class="play" aria-hidden="true"></span></span><span class="cap"><span class="t">《循環的夜》</span><span class="role">攝影指導</span><span class="m">2023</span></span></a><a class="card s4" data-yt="C27WbyOQewg" href="https://youtu.be/C27WbyOQewg" target="_blank" rel="noopener"><span class="media r169"><img src="img/f-liberte.webp" alt="《Liberté》" loading="lazy"><span class="play" aria-hidden="true"></span></span><span class="cap"><span class="t">《Liberté》</span><span class="role">收音指導</span><span class="m">2023</span></span></a><a class="card s4" data-yt="-9LCZ8lpLhs" href="https://youtu.be/-9LCZ8lpLhs" target="_blank" rel="noopener"><span class="media r169"><img src="img/f-zhichang.webp" alt="《職場的黑暗序曲》" loading="lazy"><span class="play" aria-hidden="true"></span></span><span class="cap"><span class="t">《職場的黑暗序曲》</span><span class="role">場記</span><span class="m">2023</span></span></a><a class="card s4" data-yt="hYX0MOibeJc" href="https://youtu.be/hYX0MOibeJc" target="_blank" rel="noopener"><span class="media r169"><img src="img/f-huanai.webp" alt="《幻愛》改編主題曲" loading="lazy"><span class="play" aria-hidden="true"></span></span><span class="cap"><span class="t">《幻愛》改編主題曲</span><span class="role">副導演</span><span class="m">2020</span></span></a><a class="card s4" data-yt="QEDEBlsezEM" href="https://youtu.be/QEDEBlsezEM" target="_blank" rel="noopener"><span class="media r169"><span class="ph"><span class="ph-t">《唯光》</span></span><img class="yt" src="https://i.ytimg.com/vi/QEDEBlsezEM/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="play" aria-hidden="true"></span></span><span class="cap"><span class="t">《唯光》</span><span class="role">攝影</span><span class="m"></span></span></a><a class="card s4" data-yt="yNSRkhTBXkA" href="https://youtu.be/yNSRkhTBXkA" target="_blank" rel="noopener"><span class="media r169"><span class="ph"><span class="ph-t">《我的阿嬤是外星人》</span></span><img class="yt" src="https://i.ytimg.com/vi/yNSRkhTBXkA/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="play" aria-hidden="true"></span></span><span class="cap"><span class="t">《我的阿嬤是外星人》</span><span class="role">側拍</span><span class="m">微電影</span></span></a><a class="card s4" data-yt="Ov70xCmE3JI" href="https://youtu.be/Ov70xCmE3JI" target="_blank" rel="noopener"><span class="media r169"><span class="ph"><span class="ph-t">阿桑〈葉子〉Cover MV</span></span><img class="yt" src="https://i.ytimg.com/vi/Ov70xCmE3JI/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="play" aria-hidden="true"></span></span><span class="cap"><span class="t">阿桑〈葉子〉Cover MV</span><span class="role">場記</span><span class="m"></span></span></a><a class="card s4" data-yt="d--VvfNQqFw" href="https://youtu.be/d--VvfNQqFw" target="_blank" rel="noopener"><span class="media r169"><span class="ph"><span class="ph-t">《悟洇》預告片</span></span><img class="yt" src="https://i.ytimg.com/vi/d--VvfNQqFw/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="play" aria-hidden="true"></span></span><span class="cap"><span class="t">《悟洇》預告片</span><span class="m">輔大影傳畢業製作</span></span></a></div></div>
+<div class="group" data-cat="event"><div class="gh"><span class="num">04</span><h3>Event & Documentary</h3><span class="zh">活動紀錄與成果影片</span></div><div class="grid"><a class="card s3" data-yt="zbggUi1Cxe4" href="https://youtu.be/zbggUi1Cxe4" target="_blank" rel="noopener"><span class="media r169"><span class="ph"><span class="ph-t">輔大藝術學院高校深耕年度成果影片</span></span><img class="yt" src="https://i.ytimg.com/vi/zbggUi1Cxe4/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="play" aria-hidden="true"></span></span><span class="cap"><span class="t">輔大藝術學院高校深耕年度成果影片</span><span class="role">剪接・拍攝</span><span class="m">2025</span></span></a><a class="card s3" data-yt="tOX_wYggzZA" href="https://youtu.be/tOX_wYggzZA" target="_blank" rel="noopener"><span class="media r169"><span class="ph"><span class="ph-t">輔仁大學創校 100 週年紀念音樂會</span></span><img class="yt" src="https://i.ytimg.com/vi/tOX_wYggzZA/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="play" aria-hidden="true"></span></span><span class="cap"><span class="t">輔仁大學創校 100 週年紀念音樂會</span><span class="role">攝影</span><span class="m">2025</span></span></a><a class="card s3" data-yt="0_J8_WjyCn4" href="https://youtu.be/0_J8_WjyCn4" target="_blank" rel="noopener"><span class="media r169"><span class="ph"><span class="ph-t">學生音樂會花絮 1</span></span><img class="yt" src="https://i.ytimg.com/vi/0_J8_WjyCn4/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="play" aria-hidden="true"></span></span><span class="cap"><span class="t">學生音樂會花絮 1</span><span class="role">攝影</span><span class="m"></span></span></a><a class="card s3" data-yt="FRbswDkSkgU" href="https://youtu.be/FRbswDkSkgU" target="_blank" rel="noopener"><span class="media r169"><span class="ph"><span class="ph-t">學生音樂會花絮 2</span></span><img class="yt" src="https://i.ytimg.com/vi/FRbswDkSkgU/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="play" aria-hidden="true"></span></span><span class="cap"><span class="t">學生音樂會花絮 2</span><span class="role">攝影</span><span class="m"></span></span></a><a class="card s3" data-yt="liYayL9opUs" href="https://youtu.be/liYayL9opUs" target="_blank" rel="noopener"><span class="media r169"><span class="ph"><span class="ph-t">2025 AI 計畫成果影片</span></span><img class="yt" src="https://i.ytimg.com/vi/liYayL9opUs/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="play" aria-hidden="true"></span></span><span class="cap"><span class="t">2025 AI 計畫成果影片</span><span class="role">剪接・拍攝</span><span class="m">2025</span></span></a><a class="card s3" data-yt="PlSXvP6btYw" href="https://youtu.be/PlSXvP6btYw" target="_blank" rel="noopener"><span class="media r169"><span class="ph"><span class="ph-t">課程計畫影片</span></span><img class="yt" src="https://i.ytimg.com/vi/PlSXvP6btYw/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="play" aria-hidden="true"></span></span><span class="cap"><span class="t">課程計畫影片</span><span class="role">剪接・拍攝</span><span class="m"></span></span></a><a class="card s3" data-yt="85IZQBfVte0" href="https://youtu.be/85IZQBfVte0" target="_blank" rel="noopener"><span class="media r169"><span class="ph"><span class="ph-t">畢業展覽</span></span><img class="yt" src="https://i.ytimg.com/vi/85IZQBfVte0/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="play" aria-hidden="true"></span></span><span class="cap"><span class="t">畢業展覽</span><span class="m"></span></span></a><a class="card s3" data-yt="1EL9yAqf374" href="https://youtu.be/1EL9yAqf374" target="_blank" rel="noopener"><span class="media r169"><span class="ph"><span class="ph-t">活動記錄</span></span><img class="yt" src="https://i.ytimg.com/vi/1EL9yAqf374/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="play" aria-hidden="true"></span></span><span class="cap"><span class="t">活動記錄</span><span class="m"></span></span></a></div></div>
+<div class="group" data-cat="social"><div class="gh"><span class="num">05</span><h3>Social Short-form</h3><span class="zh">社群短影音｜WeddingDay、亞星通</span></div><div class="grid"><div class="card s3" data-zoom="img/w-1.webp" tabindex="0" role="button" aria-label="放大檢視：婚禮博覽會開箱"><span class="media r45"><img src="img/w-1.webp" alt="婚禮博覽會開箱" loading="lazy"></span><span class="cap"><span class="t">婚禮博覽會開箱</span><span class="role">企劃・拍攝・剪輯</span><span class="m">WeddingDay · 2025</span></span></div><div class="card s3" data-zoom="img/w-2.webp" tabindex="0" role="button" aria-label="放大檢視：浪漫天降進場"><span class="media r45"><img src="img/w-2.webp" alt="浪漫天降進場" loading="lazy"></span><span class="cap"><span class="t">浪漫天降進場</span><span class="role">企劃・拍攝・剪輯</span><span class="m">WeddingDay · 2025</span></span></div><div class="card s3" data-zoom="img/w-3.webp" tabindex="0" role="button" aria-label="放大檢視：婚禮紀錄短片"><span class="media r45"><img src="img/w-3.webp" alt="婚禮紀錄短片" loading="lazy"></span><span class="cap"><span class="t">婚禮紀錄短片</span><span class="role">企劃・拍攝・剪輯</span><span class="m">WeddingDay · 2025</span></span></div><div class="card s3" data-zoom="img/w-5.webp" tabindex="0" role="button" aria-label="放大檢視：婚嘉年華大公開"><span class="media r45"><img src="img/w-5.webp" alt="婚嘉年華大公開" loading="lazy"></span><span class="cap"><span class="t">婚嘉年華大公開</span><span class="role">企劃・拍攝・剪輯</span><span class="m">WeddingDay · 2025</span></span></div><div class="card s3" data-zoom="img/w-6.webp" tabindex="0" role="button" aria-label="放大檢視：25 家婚禮品牌"><span class="media r45"><img src="img/w-6.webp" alt="25 家婚禮品牌" loading="lazy"></span><span class="cap"><span class="t">25 家婚禮品牌</span><span class="role">企劃・拍攝・剪輯</span><span class="m">WeddingDay · 2025</span></span></div><div class="card s3" data-zoom="img/w-7.webp" tabindex="0" role="button" aria-label="放大檢視：命定喜餅"><span class="media r45"><img src="img/w-7.webp" alt="命定喜餅" loading="lazy"></span><span class="cap"><span class="t">命定喜餅</span><span class="role">企劃・拍攝・剪輯</span><span class="m">WeddingDay · 2025</span></span></div><div class="card s3" data-zoom="img/a-1.webp" tabindex="0" role="button" aria-label="放大檢視：抗老成分 3 秒挑戰"><span class="media r45"><img src="img/a-1.webp" alt="抗老成分 3 秒挑戰" loading="lazy"></span><span class="cap"><span class="t">抗老成分 3 秒挑戰</span><span class="role">剪輯・後製</span><span class="m">亞星通 · 2026</span></span></div><div class="card s3" data-zoom="img/a-2.webp" tabindex="0" role="button" aria-label="放大檢視：按暫停決定要不要買"><span class="media r45"><img src="img/a-2.webp" alt="按暫停決定要不要買" loading="lazy"></span><span class="cap"><span class="t">按暫停決定要不要買</span><span class="role">剪輯・後製</span><span class="m">亞星通 · 2026</span></span></div><div class="card s6" data-zoom="img/a-3.webp" tabindex="0" role="button" aria-label="放大檢視：摺疊吸管冷飲杯"><span class="media r169"><img src="img/a-3.webp" alt="摺疊吸管冷飲杯" loading="lazy"></span><span class="cap"><span class="t">摺疊吸管冷飲杯</span><span class="role">剪輯・後製</span><span class="m">亞星通 · 2026</span></span></div><div class="card s6" data-zoom="img/a-4.webp" tabindex="0" role="button" aria-label="放大檢視：蜂潤電眼霜"><span class="media r169"><img src="img/a-4.webp" alt="蜂潤電眼霜" loading="lazy"></span><span class="cap"><span class="t">蜂潤電眼霜</span><span class="role">剪輯・後製</span><span class="m">亞星通 · 2026</span></span></div></div></div>
+
+      <div class="group" data-cat="expo">
+        <div class="gh"><span class="num">06</span><h3>Graduation Exhibition</h3><span class="zh">畢業成果展｜輔大影傳，松山文創園區</span></div>
+        <div class="expo">
+          <img class="big" src="img/g-expo.webp" alt="輔大影傳畢業成果展主視覺牆，松山文創園區" loading="lazy">
+          <img class="small" src="img/g-cinema.webp" alt="畢業展形象影像，戲院座位中的逆光人像" loading="lazy">
+        </div>
+      </div>
+    </div>
+    <div class="links">
+      <span class="label">More 更多短影音</span>
+      <a class="link" href="https://www.instagram.com/reel/DYuQ7u8Orat/" target="_blank" rel="noopener">Instagram Reel 01</a>
+      <a class="link" href="https://www.instagram.com/reel/DXMXEFbjuRR/" target="_blank" rel="noopener">Instagram Reel 02</a>
+      <a class="link" href="https://www.instagram.com/reel/C6gKd58hGpU/" target="_blank" rel="noopener">Instagram Reel 03</a>
+      <a class="link" href="https://youtube.com/shorts/eVeOOo0ELcc" target="_blank" rel="noopener">YouTube Shorts 01</a>
+      <a class="link" href="https://youtube.com/shorts/zOs0P2u_YVI" target="_blank" rel="noopener">YouTube Shorts 02</a>
+      <a class="link" href="https://www.instagram.com/aprilis_fjcuca28/" target="_blank" rel="noopener">畢業展 @aprilis_fjcuca28</a>
+    </div>
+    <p class="credit">商業產品與人像寫真為任職工作室期間參與的拍攝，影像版權屬各工作室與品牌所有，本人職務為攝影助理。</p>
+  </div>
+</section>
+
+<section id="clients" class="tint">
+  <div class="wrap">
+    <div class="head">
+      <div class="label">02 — Clients &amp; Projects ／ 參與品牌專案</div>
+      <h2>Brands I've Worked With.</h2>
+      <p class="side">以攝影助理身分參與<br>共 21 件專案</p>
+    </div>
+    <ul class="brands"><li>Heineken 海尼根</li><li>LINE</li><li>YAMAHA</li><li>達美樂</li><li>Paula&#x27;s Choice</li><li>LUXGEN</li><li>Tefal</li><li>NEOFLAM</li><li>天堂W</li></ul>
+    <ul class="projects"><li>寶拉珍選 Paula&#x27;s Choice 雙酸</li><li>2025 Heineken 海尼根年度精華回顧</li><li>2025 安永鱸魚精訪談</li><li>達美樂 × 胡達燒肉披薩</li><li>達美樂 龍蝦舞干貝奶香火山披薩</li><li>達美樂 起司火山披薩</li><li>達美樂 辣魔黑料理</li><li>達美樂 巨無霸披薩</li><li>2025 天堂W STUDIO W in TAIWAN</li><li>2025 LINE PAY PARTNER AWARD</li><li>2025 海尼根 ULTRA TAIWAN</li><li>2025 海尼根（太空港）</li><li>2025 海尼根 JAM JAM ASIA</li><li>海尼根戶外活動</li><li>LUXGEN Motor 納智捷</li><li>2025 LINE VOOM 第四屆創意加速金</li><li>YAMAHA 重機大會師</li><li>2024 YAMAHA 重機大會師</li><li>2024 胡連星城邦家庭日</li><li>2024 YAMAHA 親子機車教室</li><li>2024 LINE VOOM 第三屆創意加速金</li></ul>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="head">
+      <div class="label">03 — About ／ 個人介紹</div>
+      <h2>Behind the Lens.</h2>
+    </div>
+    <div class="about">
+      <figure><img src="img/portrait.webp" alt="吳采盈手持相機的個人照" loading="lazy"></figure>
+      <div class="bio">
+        <p class="intro">A visual creator with a passion for photography, storytelling and thoughtful visual communication.</p>
+        <p>我是吳采盈，來自香港，畢業於輔仁大學影像傳播學系。高中開始接觸攝影，之後一直在拍攝現場累積經驗。</p>
+        <p>2024 年起在三間攝影工作室擔任攝影助理，跟過食品、商品、人像、婚紗、品牌形象與活動拍攝，負責燈光架設、器材管理、場景與道具布置、拍攝流程協助，以及後期照片整理與基本修圖。</p>
+        <p>也做過行銷影片的企劃、拍攝與剪輯。我做事細心、學得快，重視畫面的細節，面對不熟悉的拍攝類型會主動學。</p>
+        <ul class="edu">
+          <li><b>輔仁大學 影像傳播學系</b><span>2022 — 2026</span></li>
+          <li><b>APL 電影及超媒體</b><span>2020 — 2021</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="head">
+      <div class="label">04 — Experience ／ 工作經驗與技能</div>
+      <h2>Experience &amp; Skills.</h2>
+    </div>
+    <article class="row"><div class="when"><span>2024.06</span><span class="dash">—</span><span>2026.06</span></div><div class="what"><h3>攝影助理<span class="at">綠葉工作室</span></h3><ul><li>形象照、商業攝影與活動攝影的前、中、後期支援</li><li>燈光架設、器材準備、服裝整理與造型細節調整</li><li>商品、品牌形象、商業空間拍攝，依品牌需求調整風格</li><li>拍攝流程協助：call time、場控</li><li>活動現場紀錄、後期整理與基本修圖</li></ul></div></article>
+<article class="row"><div class="when"><span>2024.04</span><span class="dash">—</span><span>2024.06</span></div><div class="what"><h3>攝影助理<span class="at">英雄攝影｜莫林婚紗</span></h3><ul><li>漢服與婚紗人像拍攝的現場支援</li><li>整理服裝、衣襬、頭紗與飾品，擺放道具</li><li>協助場景布置與燈光調整</li></ul></div></article>
+<article class="row"><div class="when"><span>2024.03</span><span class="dash">—</span><span>2024.08</span></div><div class="what"><h3>攝影助理<span class="at">土曜日</span></h3><ul><li>食物攝影與廚具商業攝影</li><li>食物造型、擺盤、色彩搭配與場景道具</li><li>配合攝影師調整燈光、構圖與拍攝角度</li></ul></div></article>
+<article class="row"><div class="when"><span>2026.05</span><span class="dash">—</span><span>2026.07</span></div><div class="what"><h3>行銷影片剪輯助理<span class="at">亞星通股份有限公司</span></h3><ul><li>品牌行銷影片、社群短影音的剪輯與後製</li><li>協助拍攝、素材整理、字幕、基礎調色與音效</li><li>發想腳本，依平台調整影片格式</li></ul></div></article>
+<article class="row"><div class="when"><span>2025.07</span><span class="dash">—</span><span>2025.08</span></div><div class="what"><h3>影音行銷企劃實習生<span class="at">WeddingDay</span></h3><ul><li>短影音企劃、腳本發想、拍攝與剪輯</li><li>撰寫社群貼文與廣告文案，圖片美編與版面編排</li><li>參與廣告文案優化與成效分析</li></ul></div></article>
+    <ul class="skills">
+      <li><span class="n">01</span><span class="en">Commercial Photography</span><span class="d">商業攝影現場：燈光架設、器材管理與準備、場控與拍攝流程協助</span></li>
+      <li><span class="n">02</span><span class="en">Product &amp; Food Styling</span><span class="d">食物造型與擺盤、商品陳列、色彩搭配與場景道具</span></li>
+      <li><span class="n">03</span><span class="en">Portrait &amp; Lifestyle</span><span class="d">人像與婚紗拍攝支援、服裝與造型細節、活動紀錄</span></li>
+      <li><span class="n">04</span><span class="en">Video Production &amp; Editing</span><span class="d">拍攝、剪輯、字幕、基礎調色與音效｜Premiere Pro、CapCut、AI 影像工具</span></li>
+      <li><span class="n">05</span><span class="en">Retouching &amp; Creative Planning</span><span class="d">照片整理與修圖、短影音腳本、社群文案｜Lightroom、Photoshop</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="head">
+      <div class="label">05 — Contact ／ 聯絡方式</div>
+      <h2>Let's Create Something Together.</h2>
+    </div>
+    <p class="lead">Available for photography assisting, commercial projects and visual collaborations.<br>有拍攝需要人手，歡迎找我。</p>
+    <a class="cta" href="mailto:ambernty1104@gmail.com">Get in Touch <span aria-hidden="true">↗</span></a>
+    <div class="cgrid">
+      <div><span class="label">Phone 電話</span><a href="tel:0905713056">0905 713 056</a></div>
+      <div><span class="label">Email</span><a href="mailto:ambernty1104@gmail.com">ambernty1104@gmail.com</a></div>
+      <div><span class="label">Instagram</span><a href="https://instagram.com/_ying.pho_" target="_blank" rel="noopener">@_ying.pho_</a></div>
+      <div><span class="label">Based in 所在地</span><p>新北市新店區</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© 2026 Amber Ng 吳采盈 — Photography &amp; Visual Production</div></footer>
+
+<div class="lb" id="lb" hidden>
+  <button type="button" id="lbx">Close 關閉</button>
+  <div class="frame" id="lbf"></div>
+</div>
+
+<script>
+(function(){
+  var kind={product:'photo',portrait:'photo',expo:'photo',film:'video',event:'video',social:'video'};
+  var chips=document.querySelectorAll('.chip'),groups=document.querySelectorAll('#grid .group');
+  chips.forEach(function(c){c.addEventListener('click',function(){
+    var f=c.dataset.f;
+    chips.forEach(function(x){x.setAttribute('aria-pressed',x===c?'true':'false')});
+    groups.forEach(function(g){g.hidden=!(f==='all'||kind[g.dataset.cat]===f)});
+  })});
+
+  var lb=document.getElementById('lb'),lbf=document.getElementById('lbf');
+  function close(){lb.hidden=true;lbf.innerHTML='';lbf.className='frame'}
+  document.getElementById('lbx').addEventListener('click',close);
+  lb.addEventListener('click',function(ev){if(ev.target===lb)close()});
+  document.addEventListener('keydown',function(ev){if(ev.key==='Escape')close()});
+
+  // 圖片：點擊放大
+  document.querySelectorAll('[data-zoom]').forEach(function(el){
+    function open(){var i=new Image();i.src=el.dataset.zoom;i.alt=el.querySelector('.t').textContent;lbf.className='frame';lbf.innerHTML='';lbf.appendChild(i);lb.hidden=false}
+    el.addEventListener('click',open);
+    el.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();open()}});
+  });
+
+  // 影片：直接開啟網站時（GitHub Pages）站內播放；在預覽框內改開 YouTube。
+  var framed=true;try{framed=window.self!==window.top}catch(e){}
+  if(framed)return;
+  document.querySelectorAll('a.card[data-yt]').forEach(function(a){a.addEventListener('click',function(ev){
+    if(ev.metaKey||ev.ctrlKey||ev.shiftKey)return;
+    ev.preventDefault();
+    lbf.className='frame video';
+    lbf.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+a.dataset.yt+'?autoplay=1&rel=0" title="影片播放" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+    lb.hidden=false;
+  })});
+})();
+</script>
+</body>
+</html>
